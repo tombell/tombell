@@ -1,3 +1,5 @@
+![Castlefield, Manchester at sunset](./castlefield.png)
+
 ### Hi, I'm Tom Bell
 
 Software engineer based in Manchester, UK. I build web software with Rails, React, and TypeScript, and outside work I mostly write native macOS tools, keyboard-driven desktop utilities, and small developer tools in Swift, Go, and TypeScript.
